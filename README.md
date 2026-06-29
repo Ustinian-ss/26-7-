@@ -10,13 +10,23 @@
 
 ## 一、魔戒机场
 
-最新地址:
+最新地址：
 
-[魔戒机场官网](https://mojie.host/register?aff=I30Acp84)
+```
+https://mojie.host/register?aff=I30Acp84
+```
 
-[魔戒官网备用地址1](https://mojie.co/register?aff=I30Acp84)
+备用地址1：
 
-[魔戒官网备用地址2](https://mojie.app/register?aff=I30Acp84)
+```
+https://mojie.co/register?aff=I30Acp84
+```
+
+备用地址2：
+
+```
+https://mojie.app/register?aff=I30Acp84
+```
 
 > 魔戒机场成立于2020年，采用按流量计费模式，流量不重置、无过期时间。
 > 适合轻度使用用户，提供低门槛流量包可供临时备用，用户基数较大，社区活跃度高。
@@ -46,9 +56,15 @@
 
 最新地址：
 
-[牛逼机场官网](https://666.66jc.top/#/login?code=po7ewlBy)
+```
+https://666.66jc.top/#/login?code=po7ewlBy
+```
 
-[牛逼机场官网备用地址](https://5.6bcloud.top/#/login?code=po7ewlBy)
+备用地址：
+
+```
+https://5.6bcloud.top/#/login?code=po7ewlBy
+```
 
 > 日常优惠券：牛逼机场666
 
@@ -94,9 +110,15 @@
 
 最新地址：
 
-[八戒机场官网](https://bajie.la/register?aff=b1NUjIoi)
+```
+https://bajie.la/register?aff=b1NUjIoi
+```
 
-[八戒官网备用地址](https://bajie.la/register?aff=b1NUjIoi)
+备用地址：
+
+```
+https://bajie.la/register?aff=b1NUjIoi
+```
 
 > 八戒机场可视为魔戒机场的升级版本。除保留按量计费流量包外，还新增了月付套餐选项。线路全面升级为IPLC/IEPL专线，在连接速度和稳定性方面表现更优。
 
@@ -126,11 +148,17 @@
 
 ## 四、flybit
 
-最新地址:
+最新地址：
 
-[flybit官网](https://1.flybit.network/#/register?code=NMDkA2lm)
+```
+https://1.flybit.network/#/register?code=NMDkA2lm
+```
 
-[flybit官网备用地址](https://goflybit.com/#/register?code=NMDkA2lm)
+备用地址：
+
+```
+https://goflybit.com/#/register?code=NMDkA2lm
+```
 
 > flybit机场是一家主打高性价比的机场，提供IEPL专线节点，即使在晚高峰也能保证稳定的连接速度。最低套餐仅需15元/月，包含128G流量，非常适合对流量需求适中但追求稳定体验的用户。
 
@@ -168,5 +196,3 @@
 | 价格 | ￥15  | ￥22  | ￥28    | ￥52  |
 
 [点击访问flybit](https://1.flybit.network/#/register?code=NMDkA2lm)
-
-
