@@ -50,7 +50,7 @@ https://mojie.app/register?aff=I30Acp84
 | 价格    | ￥19.9 | ￥29.9 | ￥52   | ￥85   | ￥179 | ￥330 | ￥888 |
 | 1GB价格 | ￥0.15 | ￥0.14 | ￥0.12 | ￥0.11 | ￥0.10 | ￥0.09 | ￥0.08 |
 
-[点击访问魔戒机场](https://mojie.pw/#/register?code=I30Acp84)
+
 
 ## 二、牛逼机场
 
@@ -104,7 +104,7 @@ https://5.6bcloud.top/#/login?code=po7ewlBy
   年付￥24.9  200G/月
   ```
 
-[点击访问牛逼机场](https://666.66jc.top/#/login?code=po7ewlBy)
+
 
 ## 三、八戒机场
 
@@ -143,7 +143,7 @@ https://bajie.la/register?aff=b1NUjIoi
 | ---- | ------ | ------- | ------- | ------- | -------- |
 | 价格 | ￥12.9  | ￥25.9  | ￥38.9    | ￥51.9  | ￥103.9   |
 
-[点击访问八戒机场](https://bajie.la/register?aff=b1NUjIoi)
+
 
 
 ## 四、flybit
@@ -194,5 +194,3 @@ https://goflybit.com/#/register?code=NMDkA2lm
 | 套餐 | 128G/月 | 192G/月 | 256G/月 | 512G/月 |
 | ---- | ------ | ------- | ------- | ------- |
 | 价格 | ￥15  | ￥22  | ￥28    | ￥52  |
-
-[点击访问flybit](https://1.flybit.network/#/register?code=NMDkA2lm)
